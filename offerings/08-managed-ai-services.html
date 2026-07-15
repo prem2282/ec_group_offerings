@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Managed AI Services | EC Group</title>
+  <meta name="description" content="After go-live, keep AI healthy: monitor quality, control cost, improve performance, and support the people using it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-paper/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-site items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="../index.html" class="flex flex-col gap-0.5">
+        <span class="font-display text-lg font-semibold tracking-tight text-ink">EC Group</span>
+        <span class="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-ink-soft/70">Software, AI & Cloud Services</span>
+      </a>
+      <button type="button" class="nav-toggle rounded-lg border border-ink/10 bg-white px-3 py-1.5 text-sm font-semibold text-ink md:hidden" aria-label="Menu">Menu</button>
+      <ul class="nav-links hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">
+        <li><a class="transition hover:text-teal" href="../index.html#start">Start here</a></li>
+        <li><a class="transition hover:text-teal" href="../case-studies.html">Case studies</a></li>
+        <li><a class="transition hover:text-teal" href="../index.html#kits">Starter kits</a></li>
+        <li><a class="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Start a conversation</a></li>
+      </ul>
+    </div>
+    <ul class="nav-links mobile-panel hidden flex-col gap-3 border-t border-ink/10 bg-paper px-5 py-4 text-sm font-medium md:hidden">
+      <li><a href="../index.html#start">Start here</a></li>
+      <li><a href="../case-studies.html">Case studies</a></li>
+      <li><a href="../index.html#kits">Starter kits</a></li>
+      <li><a class="font-semibold text-teal" href="../index.html#contact">Start a conversation</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="border-b border-ink/10 bg-gradient-to-b from-[#e7eef1] to-paper py-12 md:py-16">
+      <div class="mx-auto max-w-site px-5 lg:px-8">
+        <a class="mb-4 inline-flex text-sm font-semibold text-teal transition hover:text-teal-deep" href="../index.html#catalog">← Full catalog</a>
+        <div class="mb-3 flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Keep it running</span>
+          <span class="text-xs font-medium text-ink-soft/70">Care after go-live</span>
+        </div>
+        <p class="font-display text-xs font-semibold tracking-wide text-teal">08</p>
+        <h1 class="mt-2 max-w-[14ch] font-display text-[clamp(2rem,4vw,3rem)] font-semibold tracking-tight leading-[1.05]">Managed AI Services</h1>
+        <p class="mt-4 max-w-[46ch] text-lg leading-relaxed text-ink-soft/80">After go-live, keep AI healthy: monitor quality, control cost, improve performance, and support the people using it.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto flex max-w-site flex-col gap-12 px-5 py-10 lg:px-8 lg:py-14">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Context</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">Problems we hear</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Problem topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Quality slowly gets worse after launch", "summary": "Documents change, processes change, prompts do not.", "bullets": [{"label": "What it looks like", "text": "Assistant accuracy drops when policy PDFs are updated without re-indexing."}, {"label": "Where it hurts", "text": "Users stop using the feature they once loved."}, {"label": "Why it stalls", "text": "Go-live had no owner for continuous quality or eval refresh."}, {"label": "Cost of waiting", "text": "A working AI asset decays into shelfware within a few months."}]}, {"title": "Model bills spike with no warning", "summary": "Usage grows or prompts get heavier and finance notices first.", "bullets": [{"label": "What it looks like", "text": "A seasonal campaign triples token use overnight."}, {"label": "Where it hurts", "text": "Finance freezes AI work until somebody explains the invoice."}, {"label": "Why it stalls", "text": "No cost dashboard, budget cap, or anomaly alert was part of go-live."}, {"label": "Cost of waiting", "text": "Unit economics of the AI feature become a monthly surprise."}]}, {"title": "Nobody owns prompt and agent changes", "summary": "After the build vendor leaves, small edits become risky.", "bullets": [{"label": "What it looks like", "text": "Support manager edits a prompt in production without review."}, {"label": "Where it hurts", "text": "Silent regressions and inconsistent behavior across users."}, {"label": "Why it stalls", "text": "No versioning or change window for AI config."}, {"label": "Cost of waiting", "text": "You cannot improve the system safely, so it stays frozen or drifts randomly."}]}, {"title": "Support does not know what to do when AI fails", "summary": "Users hit blank answers or bad actions and tickets bounce.", "bullets": [{"label": "What it looks like", "text": "Agent stuck in a tool-call loop and ops restarts the service with no diagnosis."}, {"label": "Where it hurts", "text": "Customer experience dips and internal blame cycles start."}, {"label": "Why it stalls", "text": "No playbook, severity levels, or escalation contacts for AI incidents."}, {"label": "Cost of waiting", "text": "Every AI outage becomes a war-room because basic ops was never funded."}]}, {"title": "Want monthly improvements without new project paperwork", "summary": "Roadmap ideas pile up but each change needs a fresh SOW.", "bullets": [{"label": "What it looks like", "text": "Ten small quality fixes wait for budget approval."}, {"label": "Where it hurts", "text": "AI product stagnates after the launch press release."}, {"label": "Why it stalls", "text": "Procurement treats every tweak as a new project."}, {"label": "Cost of waiting", "text": "Competitors iterate weekly while your production AI stands still."}]}]</script>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Capabilities</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">What we offer</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Offer topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "AI monitoring and performance optimization", "summary": "Keep quality, speed, and cost healthy after go-live.", "sections": [{"heading": "What we do", "bullets": ["Watch answer quality, latency, and spend", "Tune prompts, retrieval, or models when drift shows up", "Fix the issues users actually hit"]}, {"heading": "How we do", "bullets": ["Dashboards and alerts from day one of the retainer", "Monthly tuning pass from production evidence", "Clear severity path for urgent failures"]}]}, {"title": "Infrastructure management for AI workloads", "summary": "Keep the platform under AI healthy so features do not die after launch.", "sections": [{"heading": "What we do", "bullets": ["Maintain environments, secrets, and deploy health for AI services", "Apply patches and safe config changes on a schedule", "Respond when the runtime under the AI breaks"]}, {"heading": "How we do", "bullets": ["Agreed change windows and checklist with your team", "Staging checks before production changes", "Incident notes so the same failure does not repeat"]}]}, {"title": "Ongoing support and eval refresh", "summary": "Update tests and content as your process and documents change.", "sections": [{"heading": "What we do", "bullets": ["Refresh evaluation sets with new real questions", "Support users and ops when AI misses", "Keep a small improvement backlog moving every month"]}, {"heading": "How we do", "bullets": ["Tag failures from live usage", "Add them to regression packs", "Ship small improvements without a new project each time"]}]}, {"title": "Monthly ROI and leadership reporting", "summary": "Show whether AI is still earning its keep.", "sections": [{"heading": "What we do", "bullets": ["Report hours saved, deflection, quality, and cost", "Call out risks and next improvements", "Give leadership a short pack they can reuse"]}, {"heading": "How we do", "bullets": ["Pull numbers from monitoring and ops metrics", "Monthly service review meeting", "Same format every month so trends are obvious"]}]}]</script>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto grid max-w-site gap-6 px-5 pb-16 lg:grid-cols-[1.5fr_1fr] lg:items-start lg:px-8 lg:pb-20">
+      <div class="rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h2 class="font-display text-xl font-semibold tracking-tight">Packages and outcomes</h2>
+        <div class="mt-4 overflow-hidden rounded-xl border border-ink/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-mist">
+              <tr>
+                <th class="px-4 py-3 font-display font-semibold">Package</th>
+                <th class="px-4 py-3 font-display font-semibold">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Care</td><td class="px-4 py-3 text-ink-soft/80">Monitoring, incidents, small fixes</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Care + Improve</td><td class="px-4 py-3 text-ink-soft/80">Monthly quality and feature upgrades</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Care + Platform</td><td class="px-4 py-3 text-ink-soft/80">Care plus AI cloud and pipeline ops</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Embedded</td><td class="px-4 py-3 text-ink-soft/80">AI ops aligned with Fractional Tech</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="sticky top-24 rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h3 class="font-display text-lg font-semibold">How we work</h3>
+        <ol class="mt-3 list-decimal pl-5 text-sm leading-relaxed text-ink-soft/85">
+            <li class="mb-2 last:mb-0">Onboard from build or inherited system</li>
+            <li class="mb-2 last:mb-0">Set SLAs and escalation contacts</li>
+            <li class="mb-2 last:mb-0">Stand up quality, cost, and uptime dashboards</li>
+            <li class="mb-2 last:mb-0">Run monthly service review</li>
+            <li class="mb-2 last:mb-0">Prioritize improvements from production evidence</li>
+        </ol>
+        <p class="mt-4 text-sm text-ink-soft/70">Natural follow-on after any production AI build.</p>
+        <a class="mt-5 inline-flex rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Set up ongoing AI care</a>
+        <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Retainer</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Monitoring</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Cost</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Aftercare</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="border-t border-ink/10 py-8">
+    <div class="mx-auto flex max-w-site flex-wrap items-baseline justify-between gap-4 px-5 text-sm text-ink-soft/70 lg:px-8">
+      <div>
+        <strong class="font-display text-ink">EC Group</strong><br />
+        Software, AI & Cloud Services
+      </div>
+      <div><a class="font-medium text-teal hover:text-teal-deep" href="../index.html">Back to home</a></div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

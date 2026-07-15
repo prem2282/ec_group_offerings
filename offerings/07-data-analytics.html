@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data &amp; Analytics | EC Group</title>
+  <meta name="description" content="Trusted data pipes, BI dashboards people use, and AI-ready analytics instead of competing Excel versions of the truth." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-paper/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-site items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="../index.html" class="flex flex-col gap-0.5">
+        <span class="font-display text-lg font-semibold tracking-tight text-ink">EC Group</span>
+        <span class="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-ink-soft/70">Software, AI & Cloud Services</span>
+      </a>
+      <button type="button" class="nav-toggle rounded-lg border border-ink/10 bg-white px-3 py-1.5 text-sm font-semibold text-ink md:hidden" aria-label="Menu">Menu</button>
+      <ul class="nav-links hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">
+        <li><a class="transition hover:text-teal" href="../index.html#start">Start here</a></li>
+        <li><a class="transition hover:text-teal" href="../case-studies.html">Case studies</a></li>
+        <li><a class="transition hover:text-teal" href="../index.html#kits">Starter kits</a></li>
+        <li><a class="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Start a conversation</a></li>
+      </ul>
+    </div>
+    <ul class="nav-links mobile-panel hidden flex-col gap-3 border-t border-ink/10 bg-paper px-5 py-4 text-sm font-medium md:hidden">
+      <li><a href="../index.html#start">Start here</a></li>
+      <li><a href="../case-studies.html">Case studies</a></li>
+      <li><a href="../index.html#kits">Starter kits</a></li>
+      <li><a class="font-semibold text-teal" href="../index.html#contact">Start a conversation</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="border-b border-ink/10 bg-gradient-to-b from-[#e7eef1] to-paper py-12 md:py-16">
+      <div class="mx-auto max-w-site px-5 lg:px-8">
+        <a class="mb-4 inline-flex text-sm font-semibold text-teal transition hover:text-teal-deep" href="../index.html#catalog">← Full catalog</a>
+        <div class="mb-3 flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Make it real</span>
+          <span class="text-xs font-medium text-ink-soft/70">Trusted metrics and AI-ready data</span>
+        </div>
+        <p class="font-display text-xs font-semibold tracking-wide text-teal">07</p>
+        <h1 class="mt-2 max-w-[14ch] font-display text-[clamp(2rem,4vw,3rem)] font-semibold tracking-tight leading-[1.05]">Data &amp; Analytics</h1>
+        <p class="mt-4 max-w-[46ch] text-lg leading-relaxed text-ink-soft/80">Trusted data pipes, BI dashboards people use, and AI-ready analytics instead of competing Excel versions of the truth.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto flex max-w-site flex-col gap-12 px-5 py-10 lg:px-8 lg:py-14">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Context</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">Problems we hear</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Problem topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Every team has different numbers for the same week", "summary": "Leadership meetings become debates about source instead of decisions.", "bullets": [{"label": "What it looks like", "text": "Sales, finance, and ops each bring a different revenue figure."}, {"label": "Where it hurts", "text": "Strategy discussions restart every time the packing list of reports changes."}, {"label": "Why it stalls", "text": "No metric dictionary or agreed grain of data."}, {"label": "Cost of waiting", "text": "Bad calls get made loudly, then quietly blamed on 'bad data'."}]}, {"title": "Month-end reporting takes days in spreadsheets", "summary": "Analysts become copy-paste machines under deadline stress.", "bullets": [{"label": "What it looks like", "text": "Two people spend three days stitching CSV exports."}, {"label": "Where it hurts", "text": "Error risk and burnout at the worst possible time of month."}, {"label": "Why it stalls", "text": "Reporting work is not treated as a product, so it never gets engineered."}, {"label": "Cost of waiting", "text": "Leadership sees numbers late, when course correction is expensive."}]}, {"title": "Dashboard exists but nobody trusts it", "summary": "People still ask for CSV dumps under the table.", "bullets": [{"label": "What it looks like", "text": "Ops ignores the portal and messages analysts for latest numbers."}, {"label": "Where it hurts", "text": "Dashboard investment looks wasted."}, {"label": "Why it stalls", "text": "Refresh cadence and definitions were never published next to the charts."}, {"label": "Cost of waiting", "text": "You keep paying for BI licenses that nobody uses for decisions."}]}, {"title": "Want chat-with-data but sources are a mess", "summary": "AI on garbage data creates confident garbage stories.", "bullets": [{"label": "What it looks like", "text": "Leadership asks for an AI analyst while customer IDs differ across systems."}, {"label": "Where it hurts", "text": "A failed AI reporting pilot becomes a political setback."}, {"label": "Why it stalls", "text": "The organization skipped pipes and keys and jumped straight to the chatbot."}, {"label": "Cost of waiting", "text": "You lose trust in both analytics and AI in one move."}]}, {"title": "Engineers stuck on one-off queries forever", "summary": "Business questions wait in a ticket queue for SQL.", "bullets": [{"label": "What it looks like", "text": "Simple ops questions need an engineer every time."}, {"label": "Where it hurts", "text": "Dev capacity is stolen from product and AI work."}, {"label": "Why it stalls", "text": "There are no self-serve views for the twenty questions ops repeats weekly."}, {"label": "Cost of waiting", "text": "Roadmap slows while engineers act as unpaid analysts."}]}]</script>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Capabilities</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">What we offer</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Offer topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Data engineering and integration pipelines", "summary": "Move operational data into a clean store on a schedule you can trust.", "sections": [{"heading": "What we do", "bullets": ["Connect CRM, billing, support, and other sources", "Transform into consistent tables for reporting", "Monitor freshness and pipeline failures"]}, {"heading": "How we do", "bullets": ["Start from the decisions leadership actually needs", "Ship one reliable pipeline before boiling the ocean", "Add quality checks for nulls, duplicates, and lag"]}]}, {"title": "BI dashboards and metric dictionaries", "summary": "Give teams one trusted dashboard with definitions everyone shares.", "sections": [{"heading": "What we do", "bullets": ["Build the weekly or ops view leaders will open", "Write metric definitions next to the charts", "Replace spreadsheet debates with a single pack"]}, {"heading": "How we do", "bullets": ["Agree grain and ownership of each key metric", "Thin dashboard first, then more domains", "Train the small set of people who maintain definitions"]}]}, {"title": "AI-driven analytics and narratives", "summary": "Add plain-language summaries on top of numbers that are already trusted.", "sections": [{"heading": "What we do", "bullets": ["Highlight what changed and what broke thresholds", "Draft short leadership briefs from verified metrics", "Flag anomalies for humans to inspect"]}, {"heading": "How we do", "bullets": ["Only enable after metric trust is in place", "Keep summaries linked back to the source charts", "Review narrative quality in the first weeks of use"]}]}, {"title": "AI-ready data foundations", "summary": "Prepare clean, access-controlled data so assistants and agents do not invent chaos.", "sections": [{"heading": "What we do", "bullets": ["Curate extracts and documents for RAG or agents", "Apply access rules and retention", "Score what is ready vs what still needs cleanup"]}, {"heading": "How we do", "bullets": ["Lineage notes so you know where each feed comes from", "Privacy review before any AI project starts", "Handoff checklist into Custom AI builds"]}]}]</script>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto grid max-w-site gap-6 px-5 pb-16 lg:grid-cols-[1.5fr_1fr] lg:items-start lg:px-8 lg:pb-20">
+      <div class="rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h2 class="font-display text-xl font-semibold tracking-tight">Packages and outcomes</h2>
+        <div class="mt-4 overflow-hidden rounded-xl border border-ink/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-mist">
+              <tr>
+                <th class="px-4 py-3 font-display font-semibold">Package</th>
+                <th class="px-4 py-3 font-display font-semibold">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Reporting rescue</td><td class="px-4 py-3 text-ink-soft/80">Trusted weekly or monthly pack</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Ops dashboard</td><td class="px-4 py-3 text-ink-soft/80">Live view of one critical process</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Pipeline backbone</td><td class="px-4 py-3 text-ink-soft/80">Scheduled monitored syncs</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">AI-ready data</td><td class="px-4 py-3 text-ink-soft/80">Curated extracts for assistants</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Executive narrative</td><td class="px-4 py-3 text-ink-soft/80">Auto summaries on verified metrics</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="sticky top-24 rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h3 class="font-display text-lg font-semibold">How we work</h3>
+        <ol class="mt-3 list-decimal pl-5 text-sm leading-relaxed text-ink-soft/85">
+            <li class="mb-2 last:mb-0">List decisions leadership actually makes</li>
+            <li class="mb-2 last:mb-0">Map sources and define data grain</li>
+            <li class="mb-2 last:mb-0">Build thin pipelines and one trusted dashboard</li>
+            <li class="mb-2 last:mb-0">Publish metric definitions next to charts</li>
+            <li class="mb-2 last:mb-0">Add quality checks and optional AI summaries</li>
+            <li class="mb-2 last:mb-0">Expand domain by domain</li>
+        </ol>
+        <p class="mt-4 text-sm text-ink-soft/70">Best before Custom AI chat-with-data ambitions.</p>
+        <a class="mt-5 inline-flex rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Get a trusted metrics baseline</a>
+        <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Pipelines</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">BI</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Metrics</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">AI-ready</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="border-t border-ink/10 py-8">
+    <div class="mx-auto flex max-w-site flex-wrap items-baseline justify-between gap-4 px-5 text-sm text-ink-soft/70 lg:px-8">
+      <div>
+        <strong class="font-display text-ink">EC Group</strong><br />
+        Software, AI & Cloud Services
+      </div>
+      <div><a class="font-medium text-teal hover:text-teal-deep" href="../index.html">Back to home</a></div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

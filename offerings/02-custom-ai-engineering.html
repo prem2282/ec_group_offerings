@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Custom AI Engineering | EC Group</title>
+  <meta name="description" content="Build production AI: LLM apps, copilots, multi-agent systems, and domain solutions that run on real work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-paper/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-site items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="../index.html" class="flex flex-col gap-0.5">
+        <span class="font-display text-lg font-semibold tracking-tight text-ink">EC Group</span>
+        <span class="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-ink-soft/70">Software, AI & Cloud Services</span>
+      </a>
+      <button type="button" class="nav-toggle rounded-lg border border-ink/10 bg-white px-3 py-1.5 text-sm font-semibold text-ink md:hidden" aria-label="Menu">Menu</button>
+      <ul class="nav-links hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">
+        <li><a class="transition hover:text-teal" href="../index.html#start">Start here</a></li>
+        <li><a class="transition hover:text-teal" href="../case-studies.html">Case studies</a></li>
+        <li><a class="transition hover:text-teal" href="../index.html#kits">Starter kits</a></li>
+        <li><a class="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Start a conversation</a></li>
+      </ul>
+    </div>
+    <ul class="nav-links mobile-panel hidden flex-col gap-3 border-t border-ink/10 bg-paper px-5 py-4 text-sm font-medium md:hidden">
+      <li><a href="../index.html#start">Start here</a></li>
+      <li><a href="../case-studies.html">Case studies</a></li>
+      <li><a href="../index.html#kits">Starter kits</a></li>
+      <li><a class="font-semibold text-teal" href="../index.html#contact">Start a conversation</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="border-b border-ink/10 bg-gradient-to-b from-[#e7eef1] to-paper py-12 md:py-16">
+      <div class="mx-auto max-w-site px-5 lg:px-8">
+        <a class="mb-4 inline-flex text-sm font-semibold text-teal transition hover:text-teal-deep" href="../index.html#catalog">← Full catalog</a>
+        <div class="mb-3 flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Start here</span>
+          <span class="text-xs font-medium text-ink-soft/70">Production AI builds</span>
+        </div>
+        <p class="font-display text-xs font-semibold tracking-wide text-teal">02</p>
+        <h1 class="mt-2 max-w-[14ch] font-display text-[clamp(2rem,4vw,3rem)] font-semibold tracking-tight leading-[1.05]">Custom AI Engineering</h1>
+        <p class="mt-4 max-w-[46ch] text-lg leading-relaxed text-ink-soft/80">Build production AI: LLM apps, copilots, multi-agent systems, and domain solutions that run on real work.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto flex max-w-site flex-col gap-12 px-5 py-10 lg:px-8 lg:py-14">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Context</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">Problems we hear</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Problem topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Competitors shipped AI in the product and you have not", "summary": "Buyers compare feature checklists and your roadmap looks behind.", "bullets": [{"label": "What it looks like", "text": "Rival SaaS now has summarize, smart search, and draft reply in-product."}, {"label": "Where it hurts", "text": "Deals stall in late-stage demos when prospects ask about AI features."}, {"label": "Why it stalls", "text": "The team is unsure which feature to build first without hurting latency or trust."}, {"label": "Cost of waiting", "text": "You keep losing bake-offs to products that look more modern on the same core workflow."}]}, {"title": "Knowledge is trapped in PDFs, wikis, and people", "summary": "New hires and support staff ask the same questions repeatedly.", "bullets": [{"label": "What it looks like", "text": "Policy answers differ by team because documents are outdated or hard to find."}, {"label": "Where it hurts", "text": "Support and ops spend hours hunting files instead of resolving work."}, {"label": "Why it stalls", "text": "A generic chatbot cannot cite sources, so staff refuse to rely on it."}, {"label": "Cost of waiting", "text": "Institutional knowledge walks out with people, and training never keeps up."}]}, {"title": "You need agents that do work, not only chat", "summary": "Simple FAQ bots do not move tickets, quotes, or cases forward.", "bullets": [{"label": "What it looks like", "text": "Users still copy answers into CRM or ticket tools by hand."}, {"label": "Where it hurts", "text": "Throughput does not improve even after an 'AI launch'."}, {"label": "Why it stalls", "text": "Nobody defined which tools the agent may call or when a human must approve."}, {"label": "Cost of waiting", "text": "You paid for novelty while the queue length stays the same."}]}, {"title": "Worry about hallucinations, cost, and security", "summary": "Leadership wants AI but refuses uncontrolled spend or leaked data.", "bullets": [{"label": "What it looks like", "text": "A week of unlimited prompts blows the API budget."}, {"label": "Where it hurts", "text": "Security teams block go-live until keys, logging, and access are clean."}, {"label": "Why it stalls", "text": "There is no eval set, so nobody can prove quality before production."}, {"label": "Cost of waiting", "text": "Pilot never graduates because risk and cost arguments have no measurements."}]}, {"title": "Internal experiments never become production", "summary": "A notebook demo impresses leadership, then stalls.", "bullets": [{"label": "What it looks like", "text": "Proof of concept on a laptop cannot handle auth, tenancy, or scale."}, {"label": "Where it hurts", "text": "Engineering has to rebuild from scratch under delivery pressure."}, {"label": "Why it stalls", "text": "No owner for environments, runbooks, or handover after the hackathon."}, {"label": "Cost of waiting", "text": "Months of 'almost ready' demos with zero durable production capability."}]}]</script>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Capabilities</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">What we offer</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Offer topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Custom LLM apps and RAG assistants", "summary": "Build an assistant on your own documents that staff can trust day to day.", "sections": [{"heading": "What we do", "bullets": ["Chat or search over policies, SOPs, and knowledge bases", "Show sources with answers so people can verify", "Apply role-based access so the wrong team cannot see the wrong files"]}, {"heading": "How we do", "bullets": ["Ingest and refresh your document set", "Tune retrieval quality on real questions from your team", "Ship behind login with logging and basic cost controls"]}]}, {"title": "Multi-agent and workflow AI systems", "summary": "Automate multi-step work across tools, with a human in the loop when it matters.", "sections": [{"heading": "What we do", "bullets": ["Agents that classify, fetch context, draft, and route work", "Tool connections to CRM, ticketing, email, or your APIs", "Approval gates before any high-risk action"]}, {"heading": "How we do", "bullets": ["Map the workflow and decide what can run alone vs needs review", "Build orchestration with retries and clear failure states", "Test on real cases before production cutover"]}]}, {"title": "In-product copilots", "summary": "Add AI inside your product UI so users do not leave the screen to get help.", "sections": [{"heading": "What we do", "bullets": ["Summarize, draft, suggest, or search inside existing screens", "Keep actions tied to the record the user is already viewing", "Meter usage so cost stays visible"]}, {"heading": "How we do", "bullets": ["Integrate with your backend APIs and auth model", "Design small UX hooks, not a bolted-on chatbot window", "Ship with evals on the exact tasks your users perform"]}]}, {"title": "Production hardening", "summary": "Turn a working demo into something Ops can run every Monday with confidence.", "sections": [{"heading": "What we do", "bullets": ["Regression checks on real prompts and documents", "Auth, tenancy, secrets, and audit trails", "Cost, latency, and quality dashboards"]}, {"heading": "How we do", "bullets": ["Build an eval set from your live scenarios", "Harden environments before go-live", "Hand over runbooks, or move into Managed AI"]}]}]</script>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto grid max-w-site gap-6 px-5 pb-16 lg:grid-cols-[1.5fr_1fr] lg:items-start lg:px-8 lg:pb-20">
+      <div class="rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h2 class="font-display text-xl font-semibold tracking-tight">Packages and outcomes</h2>
+        <div class="mt-4 overflow-hidden rounded-xl border border-ink/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-mist">
+              <tr>
+                <th class="px-4 py-3 font-display font-semibold">Package</th>
+                <th class="px-4 py-3 font-display font-semibold">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Knowledge assistant</td><td class="px-4 py-3 text-ink-soft/80">Answers from company SOPs with sources</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Domain agent</td><td class="px-4 py-3 text-ink-soft/80">Multi-step case, quote, or ticket handling</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Product copilot</td><td class="px-4 py-3 text-ink-soft/80">Draft, summarize, recommend in your UI</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Document intelligence</td><td class="px-4 py-3 text-ink-soft/80">Unstructured files to structured data</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Support / sales AI</td><td class="px-4 py-3 text-ink-soft/80">Deflect FAQs, qualify leads, draft replies</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="sticky top-24 rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h3 class="font-display text-lg font-semibold">How we work</h3>
+        <ol class="mt-3 list-decimal pl-5 text-sm leading-relaxed text-ink-soft/85">
+            <li class="mb-2 last:mb-0">Lock one use case and success metrics</li>
+            <li class="mb-2 last:mb-0">Architecture for data, models, tools, controls</li>
+            <li class="mb-2 last:mb-0">Thin vertical slice in staging</li>
+            <li class="mb-2 last:mb-0">Eval set and human review loop</li>
+            <li class="mb-2 last:mb-0">Harden for production</li>
+            <li class="mb-2 last:mb-0">Handover or move to Managed AI</li>
+        </ol>
+        <p class="mt-4 text-sm text-ink-soft/70">Pairs with Cloud &amp; AI Platform and Managed AI Services.</p>
+        <a class="mt-5 inline-flex rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Scope a production AI use case</a>
+        <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">6–12 weeks</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">RAG</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Agents</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Evals</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="border-t border-ink/10 py-8">
+    <div class="mx-auto flex max-w-site flex-wrap items-baseline justify-between gap-4 px-5 text-sm text-ink-soft/70 lg:px-8">
+      <div>
+        <strong class="font-display text-ink">EC Group</strong><br />
+        Software, AI & Cloud Services
+      </div>
+      <div><a class="font-medium text-teal hover:text-teal-deep" href="../index.html">Back to home</a></div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

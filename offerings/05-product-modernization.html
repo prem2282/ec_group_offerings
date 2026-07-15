@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Modernization | EC Group</title>
+  <meta name="description" content="Bring living products into the AI era with smarter features, cleaner architecture, and less tech debt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-paper/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-site items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="../index.html" class="flex flex-col gap-0.5">
+        <span class="font-display text-lg font-semibold tracking-tight text-ink">EC Group</span>
+        <span class="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-ink-soft/70">Software, AI & Cloud Services</span>
+      </a>
+      <button type="button" class="nav-toggle rounded-lg border border-ink/10 bg-white px-3 py-1.5 text-sm font-semibold text-ink md:hidden" aria-label="Menu">Menu</button>
+      <ul class="nav-links hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">
+        <li><a class="transition hover:text-teal" href="../index.html#start">Start here</a></li>
+        <li><a class="transition hover:text-teal" href="../case-studies.html">Case studies</a></li>
+        <li><a class="transition hover:text-teal" href="../index.html#kits">Starter kits</a></li>
+        <li><a class="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Start a conversation</a></li>
+      </ul>
+    </div>
+    <ul class="nav-links mobile-panel hidden flex-col gap-3 border-t border-ink/10 bg-paper px-5 py-4 text-sm font-medium md:hidden">
+      <li><a href="../index.html#start">Start here</a></li>
+      <li><a href="../case-studies.html">Case studies</a></li>
+      <li><a href="../index.html#kits">Starter kits</a></li>
+      <li><a class="font-semibold text-teal" href="../index.html#contact">Start a conversation</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="border-b border-ink/10 bg-gradient-to-b from-[#e7eef1] to-paper py-12 md:py-16">
+      <div class="mx-auto max-w-site px-5 lg:px-8">
+        <a class="mb-4 inline-flex text-sm font-semibold text-teal transition hover:text-teal-deep" href="../index.html#catalog">← Full catalog</a>
+        <div class="mb-3 flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Make it real</span>
+          <span class="text-xs font-medium text-ink-soft/70">Upgrade living products</span>
+        </div>
+        <p class="font-display text-xs font-semibold tracking-wide text-teal">05</p>
+        <h1 class="mt-2 max-w-[14ch] font-display text-[clamp(2rem,4vw,3rem)] font-semibold tracking-tight leading-[1.05]">Product Modernization</h1>
+        <p class="mt-4 max-w-[46ch] text-lg leading-relaxed text-ink-soft/80">Bring living products into the AI era with smarter features, cleaner architecture, and less tech debt.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto flex max-w-site flex-col gap-12 px-5 py-10 lg:px-8 lg:py-14">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Context</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">Problems we hear</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Problem topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "Competitors advertise AI and your product has none", "summary": "The market story moved faster than the roadmap.", "bullets": [{"label": "What it looks like", "text": "Prospects ask for smart search and summaries during demos."}, {"label": "Where it hurts", "text": "Sales loses momentum even when your core workflow is solid."}, {"label": "Why it stalls", "text": "Fear of bolting on a generic chatbot that damages trust in the product."}, {"label": "Cost of waiting", "text": "Pipeline conversion drops while you debate a rewrite that is not required yet."}]}, {"title": "Original vendor gone, bugs keep rising", "summary": "The product is live but nobody owns deep knowledge of the code.", "bullets": [{"label": "What it looks like", "text": "Critical payment edge case fails monthly and only one contractor vaguely remembers it."}, {"label": "Where it hurts", "text": "Every change feels like Russian roulette."}, {"label": "Why it stalls", "text": "No characterization tests or CI, so teams refuse to touch fragile modules."}, {"label": "Cost of waiting", "text": "Customer churn rises while the backlog of small fixes becomes career-risk work."}]}, {"title": "Releases are scary", "summary": "Shipping means nights, rollback panic, or frozen roadmaps.", "bullets": [{"label": "What it looks like", "text": "Last release broke checkout for two hours."}, {"label": "Where it hurts", "text": "Product and sales slow feature promises to customers."}, {"label": "Why it stalls", "text": "Quality gates were turned off because tests were flaky, and they never came back."}, {"label": "Cost of waiting", "text": "You cannot ship the improvements that would save the account."}]}, {"title": "Old stack makes hiring and change hard", "summary": "Talent prefers modern tools, and every feature costs too much.", "bullets": [{"label": "What it looks like", "text": "A small UI change takes weeks because of fragile coupled modules."}, {"label": "Where it hurts", "text": "Delivery velocity becomes a competitive disadvantage."}, {"label": "Why it stalls", "text": "Leadership wants a full rewrite, which finance will not fund and ops cannot risk."}, {"label": "Cost of waiting", "text": "You stay stuck between an unmaintainable present and an unaffordable future."}]}, {"title": "Users complain about search, speed, or clunky UX", "summary": "Retention drops even if core business logic still works.", "bullets": [{"label": "What it looks like", "text": "Users open tickets because they cannot find records fast enough."}, {"label": "Where it hurts", "text": "Support load rises and NPS falls on journeys you thought were 'fine'."}, {"label": "Why it stalls", "text": "Polish requests compete with deep technical debt and lose every prioritization meeting."}, {"label": "Cost of waiting", "text": "Customers renew less often while you keep shipping invisible backend cleanup."}]}]</script>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-teal">Capabilities</p>
+        <h2 class="mt-2 font-display text-[clamp(1.4rem,2.6vw,1.85rem)] font-semibold tracking-tight">What we offer</h2>
+        <div class="explorer mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-soft" data-explorer>
+          <div class="grid min-h-[24rem] md:grid-cols-[0.95fr_1.35fr]">
+            <aside class="explorer-list flex max-h-[28rem] flex-col gap-1 overflow-auto border-b border-ink/10 bg-gradient-to-b from-[#f9fbfc] to-[#f4f7f8] p-3 md:border-b-0 md:border-r" aria-label="Offer topics"></aside>
+            <article class="explorer-detail bg-gradient-to-b from-white to-[#fbfcfd] p-5 md:p-6" aria-live="polite"></article>
+          </div>
+          <script type="application/json" class="explorer-data">[{"title": "AI enhancement for existing applications", "summary": "Add AI features users feel inside the product you already have.", "sections": [{"heading": "What we do", "bullets": ["Smart search, summaries, drafts, or recommendations on key screens", "Keep features tied to the user's current record and permissions", "Measure adoption and quality after release"]}, {"heading": "How we do", "bullets": ["Pick one journey where users lose time today", "Ship a thin feature with evals behind feature flags", "Iterate from real usage, not guesswork"]}]}, {"title": "Stabilize and restore ship confidence", "summary": "Stop fearing releases before you rewrite anything big.", "sections": [{"heading": "What we do", "bullets": ["Restore CI, tests, and a safe deploy path", "Burn down critical bugs that hurt users or revenue", "Add monitoring so problems show up before customers do"]}, {"heading": "How we do", "bullets": ["Assess codebase and release risks in the first days", "Deliver one visible stability win early", "Only then open larger modernization work"]}]}, {"title": "Phased legacy modernization", "summary": "Modernize module by module so the business keeps running.", "sections": [{"heading": "What we do", "bullets": ["Carve out high-pain modules behind cleaner interfaces", "Move toward containers and modern deploy patterns where useful", "Avoid big-bang cutovers that risk downtime"]}, {"heading": "How we do", "bullets": ["Agree freeze / wrap / rewrite decisions with architecture review", "Ship thin slices with rollback paths", "Keep dual-run only as long as needed"]}]}, {"title": "Performance, security, and UX hardening", "summary": "Make the live product faster, safer, and clearer on the journeys that matter.", "sections": [{"heading": "What we do", "bullets": ["Fix slow pages and bottlenecks on top workflows", "Close high-priority security gaps", "Clean up confusing UX on revenue-critical paths"]}, {"heading": "How we do", "bullets": ["Profile real traffic and prioritize by impact", "Targeted fixes you can ship weekly", "Measure with before / after timings and error rates"]}]}]</script>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto grid max-w-site gap-6 px-5 pb-16 lg:grid-cols-[1.5fr_1fr] lg:items-start lg:px-8 lg:pb-20">
+      <div class="rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h2 class="font-display text-xl font-semibold tracking-tight">Packages and outcomes</h2>
+        <div class="mt-4 overflow-hidden rounded-xl border border-ink/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-mist">
+              <tr>
+                <th class="px-4 py-3 font-display font-semibold">Package</th>
+                <th class="px-4 py-3 font-display font-semibold">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">AI insert</td><td class="px-4 py-3 text-ink-soft/80">Intelligent features on current product</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Stabilize</td><td class="px-4 py-3 text-ink-soft/80">CI, tests, monitoring, bug burn-down</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Platform lift</td><td class="px-4 py-3 text-ink-soft/80">Containers, cloud patterns, deploy path</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Experience refresh</td><td class="px-4 py-3 text-ink-soft/80">Clearer UI for key journeys</td></tr>
+              <tr class="border-b border-ink/5 last:border-0"><td class="px-4 py-3 font-medium text-ink">Strangler rewrite</td><td class="px-4 py-3 text-ink-soft/80">Replace modules gradually</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="sticky top-24 rounded-2xl border border-ink/10 bg-white p-5 shadow-soft md:p-6">
+        <h3 class="font-display text-lg font-semibold">How we work</h3>
+        <ol class="mt-3 list-decimal pl-5 text-sm leading-relaxed text-ink-soft/85">
+            <li class="mb-2 last:mb-0">Assess codebase, deploy path, and user pain</li>
+            <li class="mb-2 last:mb-0">Ship one visible win</li>
+            <li class="mb-2 last:mb-0">Agree phased roadmap by risk</li>
+            <li class="mb-2 last:mb-0">Modernize and enhance in thin slices</li>
+            <li class="mb-2 last:mb-0">Keep production healthy while changing it</li>
+        </ol>
+        <p class="mt-4 text-sm text-ink-soft/70">Often paired with Cloud &amp; AI Platform and Custom AI Engineering.</p>
+        <a class="mt-5 inline-flex rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-teal-deep" href="../index.html#contact">Assess your product for AI and modernization</a>
+        <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Live products</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">AI features</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Phased</span>
+            <span class="rounded-full bg-teal-faint px-3 py-1 text-xs font-semibold text-teal-deep">Stabilize</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="border-t border-ink/10 py-8">
+    <div class="mx-auto flex max-w-site flex-wrap items-baseline justify-between gap-4 px-5 text-sm text-ink-soft/70 lg:px-8">
+      <div>
+        <strong class="font-display text-ink">EC Group</strong><br />
+        Software, AI & Cloud Services
+      </div>
+      <div><a class="font-medium text-teal hover:text-teal-deep" href="../index.html">Back to home</a></div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
