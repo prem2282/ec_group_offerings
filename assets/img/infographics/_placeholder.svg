@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e7f2f3"/>
+      <stop offset="100%" stop-color="#eef3f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect x="40" y="40" width="1120" height="595" rx="24" fill="none" stroke="#2a7a84" stroke-width="3" stroke-dasharray="14 10" opacity="0.45"/>
+  <circle cx="600" cy="300" r="48" fill="#2a7a84" opacity="0.2"/>
+  <path d="M575 300 h50 M600 275 v50" stroke="#1c5c64" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="390" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" fill="#2f4250">Drop offering photo here</text>
+  <text x="600" y="430" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#2a7a84">Replace assets/img/infographics/XX.jpg</text>
+</svg>
